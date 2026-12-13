@@ -1,0 +1,68 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>QuizSQL</RootNamespace>
+    <AssemblyName>QuizSQL</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Views\DashboardControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\DashboardControl.Designer.cs">
+      <DependentUpon>DashboardControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Views\QuizzesControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\QuizzesControl.Designer.cs">
+      <DependentUpon>QuizzesControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Views\QuestionsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\QuestionsControl.Designer.cs">
+      <DependentUpon>QuestionsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Views\StudentsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\StudentsControl.Designer.cs">
+      <DependentUpon>StudentsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Views\ExamPortalControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\ExamPortalControl.Designer.cs">
+      <DependentUpon>ExamPortalControl.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Views\ResultsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Views\ResultsControl.Designer.cs">
+      <DependentUpon>ResultsControl.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+</Project>
